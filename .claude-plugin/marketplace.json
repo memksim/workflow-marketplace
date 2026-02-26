@@ -1,0 +1,23 @@
+{
+  "name": "workflow-plugins",
+  "owner": {
+    "name": "Maksim Kosenko",
+    "email": "memksim@vk.com"
+  },
+  "plugins": [
+    {
+      "name": "researcher",
+      "source": {
+        "source": "github",
+        "repo": "memksim/researcher-plugin"
+      }
+    },
+    {
+      "name": "task-performer",
+      "source": {
+        "source": "github",
+        "repo": "memksim/task-performer-plugin"
+      }
+    }
+  ]
+}
