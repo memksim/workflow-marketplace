@@ -21,7 +21,7 @@ Claude Code plugin for code analysis and research project functionality.
 
 ### 2. Task Performer
 
-**Repository:** [memksim/taREDACTED__N51__
+**Repository:** [memksim/task-performer-plugin](https://github.com/memksim/task-performer-plugin)
 
 Claude Code plugin for performing task full workflow with automated code review and QA verification.
 
